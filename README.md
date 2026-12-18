@@ -10,7 +10,7 @@ A Swift CLI tool that fetches the latest iOS development articles, uses OpenAI t
 
 ## Environment Variables
 - `OPENAI_API_KEY`: Your OpenAI API Key.
-- `OPENAI_MODEL`: OpenAI model. Defaults to `gpt-5-mini`.
+- `OPENAI_MODEL`: OpenAI model. Defaults to `gpt-5.4-mini`.
 - `TELEGRAM_BOT_TOKEN`: Your Telegram Bot Token.
 - `TELEGRAM_CHANNEL_ID`: Your Telegram Channel ID.
 - `METRICS_DB_PATH`: SQLite metrics database path. Defaults to `.build/metrics.sqlite`.
@@ -37,7 +37,7 @@ export TELEGRAM_CHANNEL_ID=your_id
 ### Dry run
 Compare models on the same candidate pool without posting or recording metrics. Only `OPENAI_API_KEY` is required.
 ```bash
-./.build/release/iOSFeedBot --dry-run --models gpt-4.1,gpt-5-mini
+./.build/release/iOSFeedBot --dry-run --models gpt-4.1,gpt-5.4-mini
 ./.build/release/iOSFeedBot --dry-run --days-ago 2   # replay the pool from 2 days ago
 ```
 
